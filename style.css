@@ -124,7 +124,7 @@ article,
 figure {
     margin: 0;
     padding: 8px;
-    background: #fffdf8;
+    background: #dcf5fd;
     font-size: 0.9rem;
 }
 
@@ -155,19 +155,6 @@ figcaption {
     margin-top: 4px;
 }
 
-.song {
-    margin: 8px 0 0;
-}
-
-.song a {
-    display: inline-block;
-    padding: 4px 6px;
-    background: #fffdf8;
-    color: #362307;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 0.8rem;
-}
 
 .drawer {
     position: absolute;
@@ -199,8 +186,71 @@ figcaption {
     height: 210px;
     padding-left: 30px;
     padding-right: 32px;
+
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+
+    overflow: hidden;
 }
+
+#left-drawer img {
+    transform: rotate(15deg);
+    height: auto;
+    max-width: 100%;
+    scale: 0.9;
+}
+
 
 #left-drawer:hover {
     transform: translateX(-165px);
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-top: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+}
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 120px;
+    height: 210px;
+    padding: 15px 30px 15px 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#right-drawer > * {
+    transform: rotate(-90deg);
+    width: 150px;
+    height: auto;
+    padding: 8px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#right-drawer p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.25;
+}
+
+#right-drawer:hover {
+    transform: translateX(80px);
 }
